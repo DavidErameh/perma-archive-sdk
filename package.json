@@ -15,8 +15,8 @@
     "sync-abi": "forge build && node scripts/sync-abi.mjs"
   },
   "dependencies": {
-    "@irys/upload": "latest",
-    "@irys/upload-ethereum": "latest",
+    "@irys/upload": "0.0.15",
+    "@irys/upload-ethereum": "0.0.16",
     "dotenv": "^16.4.5",
     "ethers": "^6.13.0",
     "viem": "^2.21.0"
