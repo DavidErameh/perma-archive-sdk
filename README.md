@@ -181,3 +181,8 @@ npm run typecheck      # tsc --noEmit
 npm test               # Vitest unit tests (offline)
 npm run build          # Emit dist/ + .d.ts
 ```
+
+### Verified Test Metrics
+
+- **TypeScript (`vitest run`):** `9` passing (`1` skipped in `tests/live.test.ts` offline)
+- **Foundry (`ArchivePointer.sol`):** `6` passing (`5` unit tests, `1` fuzz test at `1,000` runs)
